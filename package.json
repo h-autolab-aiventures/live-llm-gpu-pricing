@@ -1,0 +1,13 @@
+{
+  "name": "live-llm-gpu-pricing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily auto-updated LLM API & Cloud GPU pricing tables and JSON powered by Apify MCP.",
+  "scripts": {
+    "update": "node scripts/update.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
