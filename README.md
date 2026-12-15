@@ -5,25 +5,24 @@
 
 Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM across OpenAI, Anthropic, Google, DeepSeek, Mistral, Meta) and **Cloud GPU hourly rates** (RunPod, Vast.ai across H200, H100, A100, L40S, RTX 4090) — normalized to clean JSON and Markdown tables for AI FinOps, LLM routing, and capacity planning.
 
-- **Last Updated (UTC):** `2026-12-15T14:35:26.799Z`
+- **Last Updated (UTC):** `2026-12-15T14:36:25.309Z`
 - **Snapshot Date:** `2026-12-15`
-- **Coverage:** **1269** LLM models (107 providers) · **51** Cloud GPU listings (2 providers)
+- **Coverage:** **1309** LLM models (107 providers) · **52** Cloud GPU listings (2 providers)
 - **Raw JSON Feeds:** [`data/latest.json`](./data/latest.json) · [`data/llm-pricing.json`](./data/llm-pricing.json) · [`data/gpu-pricing.json`](./data/gpu-pricing.json)
 
 ---
 
 ## LLM API Pricing Table (Major Providers Snapshot)
 
-> Updated `2026-12-15T14:35:26.799Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1269** normalized LLM records.
+> Updated `2026-12-15T14:36:25.309Z` · Showing 17 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1309** normalized LLM records.
 
 | Provider | Model | Model ID | Input ($/1M) | Output ($/1M) | Cached ($/1M) | Context | Source |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
-| openai | OpenAI: GPT-6.1 Terra | `openai/gpt-6.1-terra` | $1.00 | $5.00 | $0.050 | 1.1M | openrouter |
-| openai | gpt-5.4-mini-2026-03-17 | `openai/gpt-5.4-mini-2026-03-17` | $0.750 | $4.50 | $0.075 | 272K | litellm |
-| openai | gpt-3.5-turbo-1106 | `openai/gpt-3.5-turbo-1106` | $1.00 | $2.00 | — | 16K | litellm |
+| openai | OpenAI: GPT-5.4 Pro | `openai/gpt-5.4-pro` | $30.00 | $180.00 | — | 1.1M | openrouter |
+| openai | gpt-5-mini-2025-08-07 | `openai/gpt-5-mini-2025-08-07` | $0.250 | $2.00 | $0.025 | 272K | litellm |
+| openai | ft:gpt-4o-mini-2024-07-18 | `openai/ft:gpt-4o-mini-2024-07-18` | $0.300 | $1.20 | $0.150 | 128K | litellm |
 | openai | gpt-4.1-nano-2025-04-14 | `openai/gpt-4.1-nano-2025-04-14` | $0.100 | $0.400 | $0.025 | 1.0M | litellm |
-| anthropic | Anthropic: Claude Haiku 4.5 | `anthropic/claude-haiku-4.5` | $1.00 | $5.00 | $0.100 | 200K | openrouter |
-| anthropic | claude-haiku-4-5-20251001 | `anthropic/claude-haiku-4-5-20251001` | $1.00 | $5.00 | $0.100 | 200K | litellm |
+| anthropic | Anthropic: Claude Opus 4.1 | `anthropic/claude-opus-4.1` | $15.00 | $75.00 | $1.50 | 200K | openrouter |
 | google | Google: Gemini 3 Flash Preview | `google/gemini-3-flash-preview` | $0.500 | $3.00 | $0.050 | 1.0M | openrouter |
 | google | gemini-2.5-flash | `google/gemini-2.5-flash` | $0.300 | $2.50 | $0.030 | 1.0M | litellm |
 | google | gemini-2.5-flash-native-audio-preview-09-2025 | `google/gemini-2.5-flash-native-audio-preview-09-2025` | $0.500 | $2.00 | — | 1.0M | litellm |
@@ -41,7 +40,7 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 
 ## Cloud GPU Hourly Pricing Table (H200, H100, A100, L40S, RTX 4090)
 
-> Updated `2026-12-15T14:35:26.799Z` · Showing 11 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **51** normalized GPU records.
+> Updated `2026-12-15T14:36:25.309Z` · Showing 11 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **52** normalized GPU records.
 
 | GPU | Provider | VRAM | On-Demand ($/hr) | Spot ($/hr) | Source |
 | :--- | :--- | ---: | ---: | ---: | :--- |
@@ -55,7 +54,7 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 | A100 SXM | runpod | 80 GB | $1.39/hr | — | runpod |
 | L40S | runpod | 48 GB | $0.79/hr | — | runpod |
 | RTX 4090 | runpod | 24 GB | $0.34/hr | — | runpod |
-| RTX 4090 | vastai | 48 GB | $0.40/hr | $0.27/hr | vastai |
+| RTX 4090 | vastai | 48 GB | $0.43/hr | $0.27/hr | vastai |
 
 ---
 
