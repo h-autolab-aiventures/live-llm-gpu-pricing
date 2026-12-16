@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.h-autolab-aiventures/live-llm-gpu-pricing",
+  "title": "Live LLM API & Cloud GPU Pricing Tracker",
+  "description": "Live LLM token prices (OpenRouter, LiteLLM) & cloud GPU rates (RunPod, Vast.ai) via Apify MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/h-autolab-aiventures/llm-api-cloud-gpu-pricing-mcp",
+  "repository": {
+    "url": "https://github.com/h-autolab-aiventures/live-llm-gpu-pricing",
+    "source": "github",
+    "id": "1497904111"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=h-autolab-aiventures/llm-api-cloud-gpu-pricing-mcp"
+    }
+  ]
+}
