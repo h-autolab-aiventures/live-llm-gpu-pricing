@@ -5,16 +5,16 @@
 
 Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM across OpenAI, Anthropic, Google, DeepSeek, Mistral, Meta) and **Cloud GPU hourly rates** (RunPod, Vast.ai across H200, H100, A100, L40S, RTX 4090) — normalized to clean JSON and Markdown tables for AI FinOps, LLM routing, and capacity planning.
 
-- **Last Updated (UTC):** `2026-12-21T08:21:36.551Z`
-- **Snapshot Date:** `2026-12-21`
-- **Coverage:** **1262** LLM models (106 providers) · **54** Cloud GPU listings (2 providers)
+- **Last Updated (UTC):** `2026-12-22T07:59:24.176Z`
+- **Snapshot Date:** `2026-12-22`
+- **Coverage:** **1264** LLM models (106 providers) · **51** Cloud GPU listings (2 providers)
 - **Raw JSON Feeds:** [`data/latest.json`](./data/latest.json) · [`data/llm-pricing.json`](./data/llm-pricing.json) · [`data/gpu-pricing.json`](./data/gpu-pricing.json)
 
 ---
 
 ## LLM API Pricing Table (Major Providers Snapshot)
 
-> Updated `2026-12-21T08:21:36.551Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1262** normalized LLM records.
+> Updated `2026-12-22T07:59:24.176Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1264** normalized LLM records.
 
 | Provider | Model | Model ID | Input ($/1M) | Output ($/1M) | Cached ($/1M) | Context | Source |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -41,7 +41,7 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 
 ## Cloud GPU Hourly Pricing Table (H200, H100, A100, L40S, RTX 4090)
 
-> Updated `2026-12-21T08:21:36.551Z` · Showing 12 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **54** normalized GPU records.
+> Updated `2026-12-22T07:59:24.176Z` · Showing 12 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **51** normalized GPU records.
 
 | GPU | Provider | VRAM | On-Demand ($/hr) | Spot ($/hr) | Source |
 | :--- | :--- | ---: | ---: | ---: | :--- |
