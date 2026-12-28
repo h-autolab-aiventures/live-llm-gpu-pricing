@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-27T07:48:54.905Z",
-  "date": "2026-12-27",
+  "updatedAt": "2026-12-28T08:25:52.152Z",
+  "date": "2026-12-28",
   "sourceActor": "TPFbJh0fvA82zRwqt",
-  "count": 55,
+  "count": 54,
   "records": [
     {
       "category": "gpu",
       "provider": "vastai",
       "modelId": "vastai/rtx-3090",
       "name": "RTX 3090",
-      "gpuHourlyUsd": 0.0672,
+      "gpuHourlyUsd": 0.0669,
       "spotHourlyUsd": 0.0533,
       "vramGb": 24,
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "vastai",
-      "offerCount": 3,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "offerCount": 4,
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -28,21 +28,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
-    },
-    {
-      "category": "gpu",
-      "provider": "vastai",
-      "modelId": "vastai/rtx-5080",
-      "name": "RTX 5080",
-      "gpuHourlyUsd": 0.1356,
-      "spotHourlyUsd": 0.1333,
-      "vramGb": 16,
-      "modality": "gpu-compute",
-      "deltaStatus": "UNCHANGED",
-      "source": "vastai",
-      "offerCount": 1,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -54,7 +40,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -66,7 +52,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -78,7 +64,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -90,7 +76,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -102,7 +88,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -114,21 +100,21 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
       "provider": "vastai",
-      "modelId": "vastai/rtx-pro-4000",
-      "name": "RTX PRO 4000",
-      "gpuHourlyUsd": 0.1904,
-      "spotHourlyUsd": 0.1733,
-      "vramGb": 24,
+      "modelId": "vastai/rtx-5080",
+      "name": "RTX 5080",
+      "gpuHourlyUsd": 0.1915,
+      "spotHourlyUsd": 0.16,
+      "vramGb": 16,
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "vastai",
       "offerCount": 1,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -140,7 +126,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -152,7 +138,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -164,7 +150,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -176,7 +162,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -190,7 +176,7 @@
       "deltaStatus": "UNCHANGED",
       "source": "vastai",
       "offerCount": 1,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -202,7 +188,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -214,7 +200,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -226,7 +212,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -238,7 +224,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -250,7 +236,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -262,7 +248,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -274,7 +260,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -286,21 +272,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
-    },
-    {
-      "category": "gpu",
-      "provider": "vastai",
-      "modelId": "vastai/rtx-4090",
-      "name": "RTX 4090",
-      "gpuHourlyUsd": 0.4178,
-      "spotHourlyUsd": 0.4,
-      "vramGb": 48,
-      "modality": "gpu-compute",
-      "deltaStatus": "UNCHANGED",
-      "source": "vastai",
-      "offerCount": 1,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -312,21 +284,21 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
       "provider": "vastai",
-      "modelId": "vastai/rtx-5090",
-      "name": "RTX 5090",
-      "gpuHourlyUsd": 0.4477,
+      "modelId": "vastai/rtx-4090",
+      "name": "RTX 4090",
+      "gpuHourlyUsd": 0.457,
       "spotHourlyUsd": 0.4,
-      "vramGb": 32,
+      "vramGb": 48,
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "vastai",
-      "offerCount": 4,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "offerCount": 1,
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -338,7 +310,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -350,7 +322,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -362,7 +334,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -374,7 +346,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -386,7 +358,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -398,7 +370,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -410,7 +382,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -422,35 +394,35 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
+    },
+    {
+      "category": "gpu",
+      "provider": "vastai",
+      "modelId": "vastai/rtx-5090",
+      "name": "RTX 5090",
+      "gpuHourlyUsd": 0.5344,
+      "spotHourlyUsd": 0.4667,
+      "vramGb": 32,
+      "modality": "gpu-compute",
+      "deltaStatus": "UNCHANGED",
+      "source": "vastai",
+      "offerCount": 2,
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
       "provider": "vastai",
       "modelId": "vastai/rtx-pro-5000",
       "name": "RTX PRO 5000",
-      "gpuHourlyUsd": 0.6086,
+      "gpuHourlyUsd": 0.6207,
       "spotHourlyUsd": 0.2667,
-      "vramGb": 48,
+      "vramGb": 72,
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "vastai",
-      "offerCount": 1,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
-    },
-    {
-      "category": "gpu",
-      "provider": "vastai",
-      "modelId": "vastai/rtx-6000ada",
-      "name": "RTX 6000Ada",
-      "gpuHourlyUsd": 0.6193,
-      "spotHourlyUsd": 0.3467,
-      "vramGb": 48,
-      "modality": "gpu-compute",
-      "deltaStatus": "UNCHANGED",
-      "source": "vastai",
-      "offerCount": 1,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "offerCount": 3,
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -462,7 +434,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -474,7 +446,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -486,7 +458,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -498,7 +470,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -510,7 +482,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -518,13 +490,13 @@
       "modelId": "vastai/rtx-6000d",
       "name": "RTX 6000D",
       "gpuHourlyUsd": 0.9356,
-      "spotHourlyUsd": 0.8,
+      "spotHourlyUsd": 0.3333,
       "vramGb": 84,
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "vastai",
-      "offerCount": 1,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "offerCount": 2,
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -536,7 +508,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -548,7 +520,21 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
+    },
+    {
+      "category": "gpu",
+      "provider": "vastai",
+      "modelId": "vastai/rtx-pro-6000-max-q",
+      "name": "RTX PRO 6000 Max-Q",
+      "gpuHourlyUsd": 1.1626,
+      "spotHourlyUsd": 0.2667,
+      "vramGb": 96,
+      "modality": "gpu-compute",
+      "deltaStatus": "UNCHANGED",
+      "source": "vastai",
+      "offerCount": 2,
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -560,7 +546,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -574,7 +560,7 @@
       "deltaStatus": "UNCHANGED",
       "source": "vastai",
       "offerCount": 2,
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -586,7 +572,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -598,7 +584,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -610,7 +596,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -622,7 +608,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -634,7 +620,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -646,7 +632,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -658,7 +644,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -670,7 +656,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     },
     {
       "category": "gpu",
@@ -682,7 +668,7 @@
       "modality": "gpu-compute",
       "deltaStatus": "UNCHANGED",
       "source": "runpod",
-      "fetchedAt": "2026-12-27T07:48:49.706Z"
+      "fetchedAt": "2026-12-28T08:25:47.210Z"
     }
   ]
 }

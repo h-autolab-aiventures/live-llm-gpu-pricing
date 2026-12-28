@@ -5,16 +5,16 @@
 
 Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM across OpenAI, Anthropic, Google, DeepSeek, Mistral, Meta) and **Cloud GPU hourly rates** (RunPod, Vast.ai across H200, H100, A100, L40S, RTX 4090) — normalized to clean JSON and Markdown tables for AI FinOps, LLM routing, and capacity planning.
 
-- **Last Updated (UTC):** `2026-12-27T07:48:54.905Z`
-- **Snapshot Date:** `2026-12-27`
-- **Coverage:** **1267** LLM models (111 providers) · **55** Cloud GPU listings (2 providers)
+- **Last Updated (UTC):** `2026-12-28T08:25:52.152Z`
+- **Snapshot Date:** `2026-12-28`
+- **Coverage:** **1268** LLM models (111 providers) · **54** Cloud GPU listings (2 providers)
 - **Raw JSON Feeds:** [`data/latest.json`](./data/latest.json) · [`data/llm-pricing.json`](./data/llm-pricing.json) · [`data/gpu-pricing.json`](./data/gpu-pricing.json)
 
 ---
 
 ## LLM API Pricing Table (Major Providers Snapshot)
 
-> Updated `2026-12-27T07:48:54.905Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1267** normalized LLM records.
+> Updated `2026-12-28T08:25:52.152Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1268** normalized LLM records.
 
 | Provider | Model | Model ID | Input ($/1M) | Output ($/1M) | Cached ($/1M) | Context | Source |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -41,7 +41,7 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 
 ## Cloud GPU Hourly Pricing Table (H200, H100, A100, L40S, RTX 4090)
 
-> Updated `2026-12-27T07:48:54.905Z` · Showing 13 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **55** normalized GPU records.
+> Updated `2026-12-28T08:25:52.152Z` · Showing 13 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **54** normalized GPU records.
 
 | GPU | Provider | VRAM | On-Demand ($/hr) | Spot ($/hr) | Source |
 | :--- | :--- | ---: | ---: | ---: | :--- |
@@ -57,7 +57,7 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 | A100 SXM | runpod | 80 GB | $1.39/hr | — | runpod |
 | L40S | runpod | 48 GB | $0.79/hr | — | runpod |
 | RTX 4090 | runpod | 24 GB | $0.34/hr | — | runpod |
-| RTX 4090 | vastai | 48 GB | $0.42/hr | $0.40/hr | vastai |
+| RTX 4090 | vastai | 48 GB | $0.46/hr | $0.40/hr | vastai |
 
 ---
 
