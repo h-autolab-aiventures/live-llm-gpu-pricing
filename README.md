@@ -5,16 +5,16 @@
 
 Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM across OpenAI, Anthropic, Google, DeepSeek, Mistral, Meta) and **Cloud GPU hourly rates** (RunPod, Vast.ai across H200, H100, A100, L40S, RTX 4090) — normalized to clean JSON and Markdown tables for AI FinOps, LLM routing, and capacity planning.
 
-- **Last Updated (UTC):** `2026-12-30T08:00:08.849Z`
-- **Snapshot Date:** `2026-12-30`
-- **Coverage:** **1269** LLM models (111 providers) · **52** Cloud GPU listings (2 providers)
+- **Last Updated (UTC):** `2026-12-31T08:04:54.648Z`
+- **Snapshot Date:** `2026-12-31`
+- **Coverage:** **1271** LLM models (112 providers) · **51** Cloud GPU listings (2 providers)
 - **Raw JSON Feeds:** [`data/latest.json`](./data/latest.json) · [`data/llm-pricing.json`](./data/llm-pricing.json) · [`data/gpu-pricing.json`](./data/gpu-pricing.json)
 
 ---
 
 ## LLM API Pricing Table (Major Providers Snapshot)
 
-> Updated `2026-12-30T08:00:08.849Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1269** normalized LLM records.
+> Updated `2026-12-31T08:04:54.648Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1271** normalized LLM records.
 
 | Provider | Model | Model ID | Input ($/1M) | Output ($/1M) | Cached ($/1M) | Context | Source |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -41,19 +41,17 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 
 ## Cloud GPU Hourly Pricing Table (H200, H100, A100, L40S, RTX 4090)
 
-> Updated `2026-12-30T08:00:08.849Z` · Showing 14 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **52** normalized GPU records.
+> Updated `2026-12-31T08:04:54.648Z` · Showing 12 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **51** normalized GPU records.
 
 | GPU | Provider | VRAM | On-Demand ($/hr) | Spot ($/hr) | Source |
 | :--- | :--- | ---: | ---: | ---: | :--- |
 | B200 | runpod | 180 GB | $5.98/hr | — | runpod |
 | H200 NVL | runpod | 143 GB | $0.50/hr | — | runpod |
-| H200 NVL | vastai | 140 GB | $3.21/hr | $2.00/hr | vastai |
 | H200 SXM | runpod | 141 GB | $3.59/hr | — | runpod |
 | H100 PCIe | runpod | 80 GB | $1.99/hr | — | runpod |
-| H100 NVL | vastai | 94 GB | $2.34/hr | $0.65/hr | vastai |
+| H100 NVL | vastai | 94 GB | $2.34/hr | $1.99/hr | vastai |
 | H100 NVL | runpod | 94 GB | $2.59/hr | — | runpod |
 | H100 SXM | runpod | 80 GB | $2.69/hr | — | runpod |
-| A100 PCIE | vastai | 40 GB | $0.27/hr | $0.20/hr | vastai |
 | A100 SXM 40GB | runpod | 40 GB | $1.00/hr | — | runpod |
 | A100 PCIe | runpod | 80 GB | $1.19/hr | — | runpod |
 | A100 SXM | runpod | 80 GB | $1.39/hr | — | runpod |
