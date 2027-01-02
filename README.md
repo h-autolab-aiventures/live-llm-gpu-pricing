@@ -5,16 +5,16 @@
 
 Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM across OpenAI, Anthropic, Google, DeepSeek, Mistral, Meta) and **Cloud GPU hourly rates** (RunPod, Vast.ai across H200, H100, A100, L40S, RTX 4090) — normalized to clean JSON and Markdown tables for AI FinOps, LLM routing, and capacity planning.
 
-- **Last Updated (UTC):** `2027-01-01T08:08:06.448Z`
-- **Snapshot Date:** `2027-01-01`
-- **Coverage:** **1269** LLM models (111 providers) · **53** Cloud GPU listings (2 providers)
+- **Last Updated (UTC):** `2027-01-02T07:48:02.297Z`
+- **Snapshot Date:** `2027-01-02`
+- **Coverage:** **1269** LLM models (111 providers) · **54** Cloud GPU listings (2 providers)
 - **Raw JSON Feeds:** [`data/latest.json`](./data/latest.json) · [`data/llm-pricing.json`](./data/llm-pricing.json) · [`data/gpu-pricing.json`](./data/gpu-pricing.json)
 
 ---
 
 ## LLM API Pricing Table (Major Providers Snapshot)
 
-> Updated `2027-01-01T08:08:06.448Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1269** normalized LLM records.
+> Updated `2027-01-02T07:48:02.297Z` · Showing 18 flagship & cost-tier models across major providers. See [`data/llm-pricing.json`](./data/llm-pricing.json) for all **1269** normalized LLM records.
 
 | Provider | Model | Model ID | Input ($/1M) | Output ($/1M) | Cached ($/1M) | Context | Source |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
@@ -33,7 +33,7 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 | deepseek | deepseek-v3 | `deepseek/deepseek-v3` | $0.270 | $1.10 | $0.070 | 66K | litellm |
 | deepseek | deepseek-coder | `deepseek/deepseek-coder` | $0.140 | $0.280 | $0.014 | 128K | litellm |
 | mistral | devstral-latest | `mistral/devstral-latest` | $0.400 | $2.00 | $0.040 | 256K | litellm |
-| mistral | Mistral: Mistral Large 3 2512 | `mistralai/mistral-large-2512` | $0.500 | $1.50 | — | 262K | openrouter |
+| mistral | Mistral: Mistral Large 3 2512 | `mistralai/mistral-large-2512` | $0.500 | $1.50 | $0.050 | 262K | openrouter |
 | mistral | devstral-small-latest | `mistral/devstral-small-latest` | $0.100 | $0.300 | $0.010 | 256K | litellm |
 | mistral | ministral-3b-latest | `mistral/ministral-3b-latest` | $0.100 | $0.100 | $0.010 | 131K | litellm |
 
@@ -41,15 +41,15 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 
 ## Cloud GPU Hourly Pricing Table (H200, H100, A100, L40S, RTX 4090)
 
-> Updated `2027-01-01T08:08:06.448Z` · Showing 13 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **53** normalized GPU records.
+> Updated `2027-01-02T07:48:02.297Z` · Showing 12 featured GPU configurations. See [`data/gpu-pricing.json`](./data/gpu-pricing.json) for all **54** normalized GPU records.
 
 | GPU | Provider | VRAM | On-Demand ($/hr) | Spot ($/hr) | Source |
 | :--- | :--- | ---: | ---: | ---: | :--- |
 | B200 | runpod | 180 GB | $5.98/hr | — | runpod |
 | H200 NVL | runpod | 143 GB | $0.50/hr | — | runpod |
 | H200 SXM | runpod | 141 GB | $3.59/hr | — | runpod |
+| H200 | vastai | 140 GB | $3.88/hr | $1.45/hr | vastai |
 | H100 PCIe | runpod | 80 GB | $1.99/hr | — | runpod |
-| H100 NVL | vastai | 94 GB | $2.34/hr | $1.99/hr | vastai |
 | H100 NVL | runpod | 94 GB | $2.59/hr | — | runpod |
 | H100 SXM | runpod | 80 GB | $2.69/hr | — | runpod |
 | A100 SXM 40GB | runpod | 40 GB | $1.00/hr | — | runpod |
@@ -57,7 +57,6 @@ Daily auto-updated benchmark of **LLM API token pricing** (OpenRouter, LiteLLM a
 | A100 SXM | runpod | 80 GB | $1.39/hr | — | runpod |
 | L40S | runpod | 48 GB | $0.79/hr | — | runpod |
 | RTX 4090 | runpod | 24 GB | $0.34/hr | — | runpod |
-| RTX 4090 | vastai | 48 GB | $0.43/hr | $0.40/hr | vastai |
 
 ---
 
